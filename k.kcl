@@ -1,6 +1,6 @@
 package {
     name = "source_parser"
-    version = "0.2.0"
+    version = "0.2.1"
     license = "MIT"
     edition = "2026"
     description = "K0902 K 解析组合子 (开发与运维 / 编程语言工具)"
